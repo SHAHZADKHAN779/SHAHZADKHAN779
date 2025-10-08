@@ -1,77 +1,79 @@
-<!-- ==================================================
-  README for Muhammad Shahzad Khan (King 👑)
-  - Copy this file into your repository's README.md
-  - Replace usernames/links where needed (search for `REPLACE_`)
-================================================== -->
-
+<!-- Profile Header -->
 <p align="center">
-  <img width="100%" src="https://github.com/shahzadkhan779/shahzadkhan779/raw/main/assets/header-animated.svg" alt="Animated header (if missing, use typing svg below)" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F0FF&center=true&vCenter=true&width=700&lines=Hi+👋%2C+I'm+Muhammad+Shahzad+Khan+(King+👑);Turning+Ideas+into+Code+—+One+Project+at+a+Time+💻;Welcome+to+My+Coding+Universe!" alt="Typing SVG" />
 </p>
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&size=30&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&lines=Hi+👋,+I'm+Muhammad+Shahzad+Khan+(King+👑);.NET+Developer+%26+Tech+Learner;Building+real+projects+%26+sharing+knowledge" alt="Typing animation" />
-</h1>
-
+<!-- Animated Wave Banner -->
 <p align="center">
-  <a href="https://github.com/shahzadkhan779">
-    <img alt="Profile Views" src="https://komarev.com/ghpvc/?username=shahzadkhan779&color=00BFFF" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/shahzadkhan779?tab=repositories">
-    <img alt="Repos" src="https://img.shields.io/badge/Repos-50+-brightgreen?style=for-the-badge&logo=github" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/shahzadkhan779">
-    <img alt="Top Language" src="https://img.shields.io/github/languages/top/shahzadkhan779?style=for-the-badge" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0A0F0F,100:00F0FF&text=Professional%20Developer%20👑&fontColor=ffffff&fontSize=35&fontAlignY=40&animation=fadeIn" />
 </p>
 
 ---
 
-## 🔎 About Me
+### 💫 About Me  
 - 👑 **Name:** Muhammad Shahzad Khan (King)  
 - 💼 **Role:** .NET / ASP.NET Core MVC Developer  
-- 🧰 **Focus:** ASP.NET Core, C#, SQL Server, Web Development  
-- 📚 **I love:** small projects, learning new patterns, building reusable components
+- 💻 **Focus:** .NET Core, C#, SQL Server, Web Development  
+- 💡 **I love:** Building full-stack apps, learning new patterns, and writing clean code  
+- 🌍 **Location:** Pakistan 🇵🇰  
+- 🚀 **Goal:** Becoming a Top .NET Engineer in the world  
 
 ---
 
-## 🛠️ Tech Stack & Tools
+### ⚙️ My Tech Stack  
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js,sql,git,azure&perline=8" />
+  <img src="https://skillicons.dev/icons?i=dotnet,cs,html,css,js,bootstrap,git,github,visualstudio,mysql,azure" />
 </p>
 
 ---
 
-## 📈 GitHub Stats & Activity
+### 🌈 GitHub Stats  
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shahzadkhan779&show_icons=true&theme=radical&count_private=true" height="170" />
-  &nbsp;
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shahzadkhan779&theme=tokyonight" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=SHAHZADKHAN779&show_icons=true&theme=radical&hide_border=true" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SHAHZADKHAN779&theme=radical&hide_border=true" height="165"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahzadkhan779&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHAHZADKHAN779&layout=compact&theme=radical&hide_border=true" height="130"/>
 </p>
 
 ---
 
-## ✨ Featured / Pinned Projects
-> (Pin these repos in your profile for max effect)
-
-| Project | Description |
-|--------:|:-----------|
-| **Contact-Manager (MVC)** | Contact Manager built with ASP.NET Core MVC (CRUD, fake repo, search/filter). |
-| **SchoolManagementSystem** | Your main admin panel project — students, teachers, courses, azure blob helper etc. |
-| **DotNetJobHub** | Job board using .NET Core (Controllers, Views, Models). |
-| **SmallConsoleApps** | 50+ tiny console apps for learning C# topics. |
-
-*(Replace above with repo links: `[Name](https://github.com/shahzadkhan779/REPO-NAME)` )*
+### 🔥 Dynamic Badges
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SHAHZADKHAN779&label=Profile+Views&color=00F0FF&style=flat" alt="profile views"/>
+  <img src="https://img.shields.io/badge/Repos-50%2B-blue?style=flat-square&logo=github" />
+  <img src="https://img.shields.io/badge/.NET%20Core-Expert-5C2D91?style=flat-square&logo=dotnet" />
+</p>
 
 ---
 
-## 🎨 Visuals & Demos
-- Live animated header SVG: `assets/header-animated.svg` (commit this to your repo `assets/` folder)
-- GIF demo of project (put `demo.gif` in repo and reference):
-  ```md
-  ![Demo](./assets/demo.gif)
+### 🎯 Current Focus
+- 🚧 Learning: Entity Framework Core & SQL Optimization  
+- 🌱 Exploring: Azure Blob Storage & Authentication Systems  
+- 💬 Ask me about: ASP.NET Core, MVC, or SQL Server  
+
+---
+
+### 🌀 Animated Divider
+<p align="center">
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
+</p>
+
+---
+
+### 💬 Connect With Me  
+<p align="center">
+  <a href="https://github.com/SHAHZADKHAN779"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="mailto:shahzadkhan779@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
+
+---
+
+### ✨ Fun Fact  
+> “Programming is not about typing — it's about thinking.”  
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00F0FF,100:0A0F0F&section=footer" />
+</p>
