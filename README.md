@@ -1,7 +1,7 @@
 <!-- Profile Header -->
 <p align="center">
   <a href="https://github.com/SHAHZADKHAN779">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=2500&pause=1000&color=00F0FF&center=true&vCenter=true&width=700&lines=Hi+👋%2C+I'm+Muhammad+Shahzad+Khan+(King+👑);TTurning+Ideas+into+Code+—+One+Project+at+a+Time+💻;Welcome+to+My+Coding+Universe!" alt="Typing Animation"/>
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=2500&pause=1000&color=00F0FF&center=true&vCenter=true&width=700&lines=Hi+👋%2C+I'm+Muhammad+Shahzad+Khan+(King+👑);Turning+Ideas+into+Code+💻;Welcome+to+My+Coding+Universe!" alt="Typing Animation"/>
   </a>
 </p>
 
