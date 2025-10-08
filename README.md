@@ -60,17 +60,6 @@
 
 ---
 
-### 🏆 Achievements & Stats
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=SHAHZADKHAN779&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SHAHZADKHAN779&theme=tokyo-night&area=true&hide_border=true" alt="Activity Graph"/>
-</p>
-
-
-
 
 ---
 
