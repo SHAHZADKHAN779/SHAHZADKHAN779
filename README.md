@@ -41,12 +41,34 @@
 
 ---
 
-### 🔥 Dynamic Badges
+---
+
+### ⚡ My GitHub Highlights
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SHAHZADKHAN779&label=Profile+Views&color=00F0FF&style=for-the-badge" alt="Profile Views"/>
-  <img src="https://img.shields.io/badge/Total%20Repos-50%2B-blue?style=for-the-badge&logo=github" alt="Repos"/>
-  <img src="https://img.shields.io/badge/.NET%20Core-Expert-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET Core"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=SHAHZADKHAN779&theme=radical&no-frame=true&no-bg=false&margin-w=8&title=Commit,Followers,Repositories,Stars,PullRequest" alt="Trophies" />
 </p>
+
+---
+
+### 🚀 Dynamic Highlights
+<p align="center">
+  <img src="https://img.shields.io/badge/Code%20Quality-Excellent-brightgreen?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="Code Quality"/>
+  <img src="https://img.shields.io/badge/Projects-50%2B-blueviolet?style=for-the-badge&logo=github" alt="Projects"/>
+  <img src="https://img.shields.io/badge/Commits-Active%20Contributor-orange?style=for-the-badge&logo=git" alt="Commits"/>
+  <img src="https://img.shields.io/badge/.NET%20Core%20Developer-Passionate-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET Developer"/>
+</p>
+
+---
+
+### 🏆 Achievements & Stats
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SHAHZADKHAN779&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SHAHZADKHAN779&theme=tokyo-night&area=true&hide_border=true" alt="Activity Graph"/>
+</p>
+
 
 
 
