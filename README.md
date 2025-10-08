@@ -1,6 +1,8 @@
 <!-- Profile Header -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F0FF&center=true&vCenter=true&width=700&lines=Hi+👋%2C+I'm+Muhammad+Shahzad+Khan+(King+👑);Turning+Ideas+into+Code+—+One+Project+at+a+Time+💻;Welcome+to+My+Coding+Universe!" alt="Typing SVG" />
+  <a href="https://github.com/SHAHZADKHAN779">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=2500&pause=1000&color=00F0FF&center=true&vCenter=true&width=700&lines=Hi+👋%2C+I'm+Muhammad+Shahzad+Khan+(King+👑);Turning+Ideas+into+Code+—+One+Project+at+a+Time+💻;Welcome+to+My+Coding+Universe!" alt="Typing Animation"/>
+  </a>
 </p>
 
 <!-- Animated Wave Banner -->
@@ -41,10 +43,12 @@
 
 ### 🔥 Dynamic Badges
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SHAHZADKHAN779&label=Profile+Views&color=00F0FF&style=flat" alt="profile views"/>
-  <img src="https://img.shields.io/badge/Repos-50%2B-blue?style=flat-square&logo=github" />
-  <img src="https://img.shields.io/badge/.NET%20Core-Expert-5C2D91?style=flat-square&logo=dotnet" />
+  <img src="https://komarev.com/ghpvc/?username=SHAHZADKHAN779&label=Profile+Views&color=00F0FF&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://img.shields.io/badge/Total%20Repos-50%2B-blue?style=for-the-badge&logo=github" alt="Repos"/>
+  <img src="https://img.shields.io/badge/.NET%20Core-Expert-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET Core"/>
 </p>
+
+
 
 ---
 
