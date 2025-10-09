@@ -7,13 +7,13 @@
 
 <!-- Animated Wave Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0A0F0F,100:00F0FF&text=Professional%20Developer%20👑&fontColor=ffffff&fontSize=35&fontAlignY=40&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0A0F0F,100:00F0FF&text=Professional%20Web%20Developer%20👑&fontColor=ffffff&fontSize=35&fontAlignY=40&animation=fadeIn" />
 </p>
 
 ---
 
 ### 💫 About Me  
-- 👑 **Name:** Muhammad Shahzad Khan (King)  
+- 👑 **Name:** Muhammad Shahzad Khan 👑  
 - 💼 **Role:** .NET / ASP.NET Core MVC Developer  
 - 💻 **Focus:** .NET Core, C#, SQL Server, Web Development  
 - 💡 **I love:** Building full-stack apps, learning new patterns, and writing clean code  
