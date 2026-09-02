@@ -1,101 +1,79 @@
-<!-- Profile Header -->
-<p align="center">
+<!-- HERO -->
+
+<div align="center">
+
+# 👑 Muhammad Shahzad Khan
+
+### .NET / ASP.NET Core MVC Developer
+
+<p>
   <a href="https://github.com/SHAHZADKHAN779">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=2500&pause=1000&color=00F0FF&center=true&vCenter=true&width=700&lines=Hi+👋%2C+I'm+Muhammad+Shahzad+Khan+👑;Turning+Ideas+into+Code+💻;Welcome+to+My+Coding+Universe!" alt="Typing Animation"/>
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=2500&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Building+Real-World+.NET+Applications;ASP.NET+Core+MVC+%7C+EF+Core+%7C+SQL+Server;Turning+Ideas+Into+Clean+Code+💻" />
   </a>
 </p>
 
-<!-- Animated Wave Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0A0F0F,100:00F0FF&text=Professional%20Web%20Developer%20👑&fontColor=ffffff&fontSize=35&fontAlignY=40&animation=fadeIn" />
+<p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0A0F0F,100:00F0FF&section=header" />
 </p>
 
----
-
-### 💫 About Me  
-- 👑 **Name:** Muhammad Shahzad Khan 👑  
-- 💼 **Role:** .NET / ASP.NET Core MVC Developer  
-- 💻 **Focus:** .NET Core, C#, SQL Server, Web Development  
-- 💡 **I love:** Building full-stack apps, learning new patterns, and writing clean code  
-- 🌍 **Location:** Pakistan 🇵🇰  
-- 🚀 **Goal:** Becoming a Top .NET Engineer in the world  
+</div>
 
 ---
 
-### ⚙️ My Tech Stack  
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet,cs,html,css,js,bootstrap,git,github,visualstudio,mysql,azure" />
-</p>
+## 👋 About Me
+
+I'm **Muhammad Shahzad Khan 👑**, a .NET developer focused on building
+practical and scalable web applications using the Microsoft ecosystem.
+
+- 💻 **.NET / ASP.NET Core MVC Developer**
+- 🔷 C# & Object-Oriented Programming
+- 🗄️ SQL Server & Entity Framework Core
+- 🔐 Authentication & Role-Based Authorization
+- 🏗️ Repository Pattern & Dependency Injection
+- 🚀 Building real-world MVC applications
+- 🎯 Goal: Become a strong professional **.NET Engineer**
 
 ---
 
-### 🌈 GitHub Stats  
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SHAHZADKHAN779&show_icons=true&theme=radical&hide_border=true" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SHAHZADKHAN779&theme=radical&hide_border=true" height="165"/>
-</p>
+## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHAHZADKHAN779&layout=compact&theme=radical&hide_border=true" height="130"/>
-</p>
+<div align="center">
 
----
+### Backend
 
----
+<img src="https://skillicons.dev/icons?i=dotnet,cs" />
 
-### ⚡ My GitHub Highlights
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SHAHZADKHAN779&theme=radical&no-frame=true&no-bg=false&margin-w=8&title=Commit,Followers,Repositories,Stars,PullRequest" alt="Trophies" />
-</p>
+### Frontend
 
----
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" />
 
-### 🚀 Dynamic Highlights
-<p align="center">
-  <img src="https://img.shields.io/badge/Code%20Quality-Excellent-brightgreen?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="Code Quality"/>
-  <img src="https://img.shields.io/badge/Projects-50%2B-blueviolet?style=for-the-badge&logo=github" alt="Projects"/>
-  <img src="https://img.shields.io/badge/Commits-Active%20Contributor-orange?style=for-the-badge&logo=git" alt="Commits"/>
-  <img src="https://img.shields.io/badge/.NET%20Core%20Developer-Passionate-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET Developer"/>
-</p>
+### Database
+
+<img src="https://skillicons.dev/icons?i=sqlserver" />
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode" />
+
+</div>
 
 ---
 
+## 🚀 Featured Project
 
----
+### 📚 BooksManager
 
-### 🎯 Current Focus
-- 🚧 Learning: Entity Framework Core & SQL Optimization  
-- 🌱 Exploring: Azure Blob Storage & Authentication Systems  
-- 💬 Ask me about: ASP.NET Core, MVC, or SQL Server  
+A complete **ASP.NET Core MVC Book Management System** built using:
 
----
-
-### 🌀 Animated Divider
-<p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
-</p>
-
----
-
-### 💬 Connect With Me  
-<p align="center">
-  <a href="https://github.com/SHAHZADKHAN779"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="mailto:shahzadkhan779@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/muhammad-shahzad-021228241/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.facebook.com/shahzadkhan.10102/">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
-</a>
-<a href="https://wa.me/923122894471">
-  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-</a>
-
-</p>
-
----
-
-### ✨ Fun Fact  
-> “Programming is not about typing — it's about thinking.”  
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00F0FF,100:0A0F0F&section=footer" />
-</p>
+```text
+ASP.NET Core MVC
+C#
+Entity Framework Core
+SQL Server
+Repository Pattern
+Dependency Injection
+ASP.NET Core Identity
+Authentication
+Authorization
+Role-Based Access
+Bootstrap
