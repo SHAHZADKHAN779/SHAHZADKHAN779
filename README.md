@@ -1,79 +1,55 @@
-<!-- HERO -->
-
 <div align="center">
 
-# 👑 Muhammad Shahzad Khan
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:050505,50:0A0F0F,100:00F0FF&text=MUHAMMAD%20SHAHZAD%20KHAN%20👑&fontColor=ffffff&fontSize=38&fontAlignY=40&animation=fadeIn"/>
 
-### .NET / ASP.NET Core MVC Developer
+<a href="https://github.com/SHAHZADKHAN779">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=900&color=00F0FF&center=true&vCenter=true&width=750&lines=.NET+%2F+ASP.NET+Core+MVC+Developer;Building+Modern+Web+Applications+💻;C%23+%7C+EF+Core+%7C+SQL+Server;Turning+Ideas+Into+Code+🚀"/>
+</a>
 
-<p>
-  <a href="https://github.com/SHAHZADKHAN779">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=2500&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Building+Real-World+.NET+Applications;ASP.NET+Core+MVC+%7C+EF+Core+%7C+SQL+Server;Turning+Ideas+Into+Clean+Code+💻" />
-  </a>
-</p>
+<br>
 
-<p>
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0A0F0F,100:00F0FF&section=header" />
-</p>
+<img src="https://komarev.com/ghpvc/?username=SHAHZADKHAN779&label=PROFILE+VIEWS&color=00F0FF&style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 👋 About Me
-
-I'm **Muhammad Shahzad Khan 👑**, a .NET developer focused on building
-practical and scalable web applications using the Microsoft ecosystem.
-
-- 💻 **.NET / ASP.NET Core MVC Developer**
-- 🔷 C# & Object-Oriented Programming
-- 🗄️ SQL Server & Entity Framework Core
-- 🔐 Authentication & Role-Based Authorization
-- 🏗️ Repository Pattern & Dependency Injection
-- 🚀 Building real-world MVC applications
-- 🎯 Goal: Become a strong professional **.NET Engineer**
-
----
-
-## 🛠️ Tech Stack
-
 <div align="center">
 
-### Backend
-
-<img src="https://skillicons.dev/icons?i=dotnet,cs" />
-
-### Frontend
-
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" />
-
-### Database
-
-<img src="https://skillicons.dev/icons?i=sqlserver" />
-
-### Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode" />
+### ⚡ `CODE • BUILD • LEARN • REPEAT`
 
 </div>
 
----
+## 🧑‍💻 About Me
 
-## 🚀 Featured Project
+<table>
+<tr>
+<td width="55%">
 
-### 📚 BooksManager
+### 👑 Muhammad Shahzad Khan
 
-A complete **ASP.NET Core MVC Book Management System** built using:
+I'm a **.NET Developer** passionate about building real-world applications and continuously improving my development skills.
+
+🔷 **Specialization:** .NET / ASP.NET Core MVC  
+💻 **Languages:** C#  
+🗄️ **Database:** SQL Server  
+🏗️ **Architecture:** MVC • Repository Pattern • DI  
+🔐 **Security:** Identity • Authentication • Authorization  
+🚀 **Goal:** Become a world-class .NET Engineer
+
+</td>
+
+<td width="45%">
 
 ```text
-ASP.NET Core MVC
-C#
-Entity Framework Core
-SQL Server
-Repository Pattern
-Dependency Injection
-ASP.NET Core Identity
-Authentication
-Authorization
-Role-Based Access
-Bootstrap
+╔══════════════════════╗
+║   DEVELOPER MODE     ║
+╠══════════════════════╣
+║ 💻 C#                ║
+║ 🔷 ASP.NET Core      ║
+║ 🗄️ SQL Server        ║
+║ ⚡ EF Core            ║
+║ 🔐 Identity          ║
+║ 🏗️ MVC               ║
+║ 🚀 Always Learning   ║
+╚══════════════════════╝
